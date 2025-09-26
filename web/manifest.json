@@ -1,6 +1,6 @@
 {
-    "name": "fitness",
-    "short_name": "fitness",
+    "name": "diner_app",
+    "short_name": "diner_app",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
